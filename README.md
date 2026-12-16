@@ -1,12 +1,12 @@
 # Music Recommendation Semantics
 
-Учебный проект: content-based рекомендации музыки на небольшом открытом датасете. Ноутбук выполнен end-to-end и сохранён с выводами и графиками.
+Сontent-based рекомендации музыки на небольшом открытом датасете
 
 **[Открыть ноутбук](music_recommendation_semantics.ipynb)**
 
 ## Инструменты
 
-`Python`, `pandas`, `numpy`, `librosa`, `torch`, `transformers`, `scikit-learn`, `umap-learn`, `matplotlib`, `seaborn`. Для консультаций, составления инфографики и струтуризации работы использовались llm.
+`Python`, `pandas`, `numpy`, `librosa`, `torch`, `transformers`, `scikit-learn`, `umap-learn`, `matplotlib`, `seaborn`. 
 
 ## Что сделано
 
